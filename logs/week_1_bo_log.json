@@ -1,0 +1,144 @@
+{
+  "week": 1,
+  "timestamp": "2026-12-07T23:22:33.004944+00:00",
+  "data_directory": "/content/drive/MyDrive/CapStone project/Data/Initial data",
+  "primary_acquisition": "UCB",
+  "functions": {
+    "function_1": {
+      "dim": 2,
+      "n_samples": 10,
+      "best_observed_x": "0.731024-0.733000",
+      "best_observed_y": 7.710875114502849e-16,
+      "adaptive_beta": 1.96,
+      "chosen_query": "0.705470-0.440152",
+      "predicted_mean": -3.073101719951437e-05,
+      "predicted_std": 0.0009860663625439723,
+      "normalised_dist_to_best": 0.2079,
+      "strategy_mode": "High Exploration (Sparse Gap)",
+      "alternative_queries": {
+        "UCB": "0.705470-0.440152",
+        "PI_eta": "0.031429-0.636410",
+        "EI_eta": "0.936729-0.137521"
+      }
+    },
+    "function_2": {
+      "dim": 2,
+      "n_samples": 10,
+      "best_observed_x": "0.702637-0.926564",
+      "best_observed_y": 0.6112052157614438,
+      "adaptive_beta": 1.96,
+      "chosen_query": "0.963690-0.968877",
+      "predicted_mean": 0.3571827496537586,
+      "predicted_std": 0.208095216065612,
+      "normalised_dist_to_best": 0.187,
+      "strategy_mode": "High Exploration (Sparse Gap)",
+      "alternative_queries": {
+        "UCB": "0.963690-0.968877",
+        "PI_eta": "0.696828-0.000000",
+        "EI_eta": "0.695187-0.870957"
+      }
+    },
+    "function_3": {
+      "dim": 3,
+      "n_samples": 15,
+      "best_observed_x": "0.492581-0.611593-0.340176",
+      "best_observed_y": -0.034835313350078584,
+      "adaptive_beta": 2.16,
+      "chosen_query": "0.140342-0.000000-0.000000",
+      "predicted_mean": -0.061016450441567234,
+      "predicted_std": 0.09014028771477939,
+      "normalised_dist_to_best": 0.4523,
+      "strategy_mode": "High Exploration (Sparse Gap)",
+      "alternative_queries": {
+        "UCB": "0.140342-0.000000-0.000000",
+        "PI_eta": "0.764340-0.897195-0.373733",
+        "EI_eta": "0.707096-0.000000-0.000000"
+      }
+    },
+    "function_4": {
+      "dim": 4,
+      "n_samples": 30,
+      "best_observed_x": "0.577766-0.428772-0.425826-0.249007",
+      "best_observed_y": -4.025542281908162,
+      "adaptive_beta": 2.35,
+      "chosen_query": "0.408929-0.412155-0.349637-0.430896",
+      "predicted_mean": -1.946149036349249,
+      "predicted_std": 0.8600038030497277,
+      "normalised_dist_to_best": 0.1301,
+      "strategy_mode": "Exploitation (Refining Peak)",
+      "alternative_queries": {
+        "UCB": "0.408929-0.412155-0.349637-0.430896",
+        "PI_eta": "0.544680-0.427725-0.415797-0.268458",
+        "EI_eta": "0.440431-0.425457-0.378362-0.397090"
+      }
+    },
+    "function_5": {
+      "dim": 4,
+      "n_samples": 20,
+      "best_observed_x": "0.224189-0.846480-0.879484-0.878516",
+      "best_observed_y": 1088.8596181962705,
+      "adaptive_beta": 2.35,
+      "chosen_query": "0.000000-0.000000-0.999999-0.999999",
+      "predicted_mean": 1639.0189067262725,
+      "predicted_std": 171.62321185872617,
+      "normalised_dist_to_best": 0.4461,
+      "strategy_mode": "High Exploration (Sparse Gap)",
+      "alternative_queries": {
+        "UCB": "0.000000-0.000000-0.999999-0.999999",
+        "PI_eta": "0.336357-0.312289-0.960064-0.898761",
+        "EI_eta": "0.000000-0.697320-0.999999-0.999999"
+      }
+    },
+    "function_6": {
+      "dim": 5,
+      "n_samples": 20,
+      "best_observed_x": "0.728186-0.154693-0.732552-0.693997-0.056401",
+      "best_observed_y": -0.7142649478202404,
+      "adaptive_beta": 2.55,
+      "chosen_query": "0.319113-0.000000-0.621945-0.999999-0.000000",
+      "predicted_mean": -0.39068053258030777,
+      "predicted_std": 0.42478087728494973,
+      "normalised_dist_to_best": 0.2451,
+      "strategy_mode": "High Exploration (Sparse Gap)",
+      "alternative_queries": {
+        "UCB": "0.319113-0.000000-0.621945-0.999999-0.000000",
+        "PI_eta": "0.681562-0.177435-0.721948-0.737524-0.040263",
+        "EI_eta": "0.464678-0.242112-0.574852-0.999999-0.000000"
+      }
+    },
+    "function_7": {
+      "dim": 6,
+      "n_samples": 30,
+      "best_observed_x": "0.057896-0.491672-0.247422-0.218118-0.420428-0.730970",
+      "best_observed_y": 1.3649683044991994,
+      "adaptive_beta": 2.74,
+      "chosen_query": "0.000000-0.000000-0.999999-0.200159-0.361002-0.838512",
+      "predicted_mean": 1.184671759574508,
+      "predicted_std": 0.18159301343748513,
+      "normalised_dist_to_best": 0.3712,
+      "strategy_mode": "Balanced Exploration/Exploitation",
+      "alternative_queries": {
+        "UCB": "0.000000-0.000000-0.999999-0.200159-0.361002-0.838512",
+        "PI_eta": "0.023514-0.442848-0.281834-0.221068-0.404178-0.734827",
+        "EI_eta": "0.000000-0.082186-0.550399-0.218083-0.375339-0.747501"
+      }
+    },
+    "function_8": {
+      "dim": 8,
+      "n_samples": 40,
+      "best_observed_x": "0.056447-0.065956-0.022929-0.038786-0.403935-0.801055-0.488307-0.893085",
+      "best_observed_y": 9.598482002566342,
+      "adaptive_beta": 3.14,
+      "chosen_query": "0.000000-0.000000-0.000000-0.000000-0.999999-0.000000-0.000000-0.000000",
+      "predicted_mean": 10.134512595898915,
+      "predicted_std": 0.3052774381984729,
+      "normalised_dist_to_best": 0.5053,
+      "strategy_mode": "High Exploration (Sparse Gap)",
+      "alternative_queries": {
+        "UCB": "0.000000-0.000000-0.000000-0.000000-0.999999-0.000000-0.000000-0.000000",
+        "PI_eta": "0.086759-0.063279-0.096312-0.139714-0.975562-0.519644-0.234468-0.288910",
+        "EI_eta": "0.062339-0.001414-0.124756-0.000000-0.999999-0.380831-0.031586-0.999999"
+      }
+    }
+  }
+}
