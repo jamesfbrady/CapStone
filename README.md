@@ -20,7 +20,7 @@ This project applies Bayesian optimisation to solve eight complex, unknown decis
 * `plots/` — Convergence curves and 2D surrogate surface visualisations.
 * `DATASHEET.md` & `MODEL_CARD.md` — Dataset provenance, surrogate assumptions, and limitations.
 
-## 4. Technical Approach (Plain-English Overview)
+## 4. Technical Approach
 Our weekly Python pipeline fits an anisotropic Matérn ($\nu=2.5$) + `WhiteKernel` Gaussian Process (`normalize_y=True`) using these transparent controls:
 * **Starting Curiosity Dial (`BASE_BETA`):** Controls how strongly the model favours uncertain, unexplored areas over known good spots. Lowered from `1.96` (Round 1) to `1.50` (Rounds 2–3) to curb corner-chasing on the `0.000000` / `0.999999` boundaries.
 * **Auto-Adjusting Curiosity Dial (`adaptive_beta`):** Takes `BASE_BETA` and boosts curiosity by 10% per extra dimension above 2D (for emptier high-D spaces), while cooling it down by 4% per week (minimum 60%) to shift toward refining known peaks.
