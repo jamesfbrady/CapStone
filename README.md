@@ -41,6 +41,3 @@ Raw `.npy` dataset archives are hosted externally via the Imperial College Execu
 ## Best Observed Results (Through Round 2 / Stage 2)
 * **F1 (2D, $N=12$):** `7.7109e-16` | **F2 (2D, $N=12$):** `0.6112` | **F3 (3D, $N=17$):** *(See `logs/week_3_bo_log.json`)* | **F4 (4D, $N=32$):** `0.5797`
 * **F5 (4D, $N=22$):** `8662.41` | **F6 (5D, $N=22$):** `-0.5734` | **F7 (6D, $N=32$):** `1.6238` | **F8 (8D, $N=42$):** `9.7048`
-```[cite: 4]
-
-You can paste this straight into `README.md` on GitHub (`jamesfbrady/capstone`) and commit the changes—it is ~590 words, well within the 700-word limit[cite: 4].
