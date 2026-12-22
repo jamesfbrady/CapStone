@@ -16,7 +16,7 @@ This project applies Bayesian optimisation to solve eight complex, unknown decis
 * `DATASHEET.md` — Documentation of dataset structure, provenance, and limitations.
 * `MODEL_CARD.md` — Documentation of surrogate model assumptions, behaviour, and practical considerations.
 
-## How the Strategy Works (Plain-English Overview)
+## How the Strategy Works
 Instead of relying on black-box trial and error, our weekly Python pipeline uses a few simple, transparent controls:
 * **Starting Curiosity Dial (`BASE_BETA`):** Sets how strongly the model favours uncertain, unexplored areas over known good spots. Lowered from `1.96` in Round 1 to `1.50` in Rounds 2–3 to curb corner-chasing on the `0.000000` / `0.999999` boundaries.
 * **Auto-Adjusting Curiosity Dial (`adaptive_beta`):** Takes `BASE_BETA` and tweaks it automatically for each function and week—boosting curiosity by 10% for every extra dimension above 2D (because higher-dimensional spaces are emptier) and cooling it down by 4% per week (to a minimum of 60%) so later rounds focus on refining known peaks.
