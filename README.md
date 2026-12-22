@@ -34,7 +34,7 @@ Instead of relying on black-box trial and error, our weekly Python pipeline uses
 Per project guidelines, raw NumPy dataset archives (`.npy`) are stored externally rather than committed directly to GitHub. Cumulative input and output arrays are hosted via the Imperial College Executive Education Capstone Project Portal (Modules 12–24).
 
 ## Best Observed Results (Updated Through Round 2 / Stage 2)
-*(Update this table weekly through Module 24)*
+*(This table is updated weekly through Module 24)*
 * **Function 1 (2D, $N=12$):** `Best Y = 7.7109e-16`
 * **Function 2 (2D, $N=12$):** `Best Y = 0.6112`
 * **Function 3 (3D, $N=17$):** *(See `logs/week_3_bo_log.json`)*
