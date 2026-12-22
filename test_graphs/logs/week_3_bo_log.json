@@ -1,0 +1,154 @@
+{
+  "week": 3,
+  "environment": "test_graphs",
+  "timestamp": "2026-12-22T17:50:31.310175+00:00",
+  "data_directory": "/content/drive/MyDrive/CapStone project/Data/Initial data",
+  "output_root": "/content/drive/MyDrive/CapStone project/Data/test_graphs",
+  "cumulative_directory": "/content/drive/MyDrive/CapStone project/Data/test_graphs/Cumulative data",
+  "functions": {
+    "function_1": {
+      "dim": 2,
+      "n_samples": 12,
+      "best_observed_x": "0.731024-0.733000",
+      "best_observed_y": 7.710875114502849e-16,
+      "acquisition_used": "UCB",
+      "adaptive_beta": 1.38,
+      "chosen_query": "0.542372-0.184854",
+      "predicted_mean": -0.00023275925530288368,
+      "predicted_std": 0.000998001078121708,
+      "normalised_dist_to_best": 0.4099,
+      "strategy_mode": "High Exploration (Sparse Gap)",
+      "alternative_queries": {
+        "UCB": "0.542372-0.184854",
+        "PI_eta": "0.518790-0.703018",
+        "EI_eta": "0.512093-0.226496"
+      }
+    },
+    "function_2": {
+      "dim": 2,
+      "n_samples": 12,
+      "best_observed_x": "0.702637-0.926564",
+      "best_observed_y": 0.6112052157614438,
+      "acquisition_used": "EI",
+      "adaptive_beta": 1.38,
+      "chosen_query": "0.689100-0.909032",
+      "predicted_mean": 0.6265420950167315,
+      "predicted_std": 0.060743374574953456,
+      "normalised_dist_to_best": 0.0157,
+      "strategy_mode": "Exploitation (Refining Peak)",
+      "alternative_queries": {
+        "UCB": "0.687908-0.860122",
+        "PI_eta": "0.691855-0.870970",
+        "EI_eta": "0.689100-0.909032"
+      }
+    },
+    "function_3": {
+      "dim": 3,
+      "n_samples": 17,
+      "best_observed_x": "0.492581-0.611593-0.340176",
+      "best_observed_y": -0.034835313350078584,
+      "acquisition_used": "EI",
+      "adaptive_beta": 1.52,
+      "chosen_query": "0.472281-0.880156-0.084471",
+      "predicted_mean": -0.0680960770989945,
+      "predicted_std": 0.07291821001205064,
+      "normalised_dist_to_best": 0.2144,
+      "strategy_mode": "High Exploration (Sparse Gap)",
+      "alternative_queries": {
+        "UCB": "0.533387-0.869969-0.087520",
+        "PI_eta": "0.808234-0.947687-0.074622",
+        "EI_eta": "0.472281-0.880156-0.084471"
+      }
+    },
+    "function_4": {
+      "dim": 4,
+      "n_samples": 32,
+      "best_observed_x": "0.408929-0.412155-0.349637-0.430896",
+      "best_observed_y": 0.5796764149530316,
+      "acquisition_used": "EI",
+      "adaptive_beta": 1.66,
+      "chosen_query": "0.384121-0.415743-0.416712-0.435138",
+      "predicted_mean": 0.363043727224877,
+      "predicted_std": 0.5876411018301867,
+      "normalised_dist_to_best": 0.0359,
+      "strategy_mode": "Exploitation (Refining Peak)",
+      "alternative_queries": {
+        "UCB": "0.376324-0.416428-0.427198-0.438018",
+        "PI_eta": "0.391233-0.415308-0.405956-0.432410",
+        "EI_eta": "0.384121-0.415743-0.416712-0.435138"
+      }
+    },
+    "function_5": {
+      "dim": 4,
+      "n_samples": 22,
+      "best_observed_x": "0.999999-0.999999-0.999999-0.999999",
+      "best_observed_y": 8662.405001248297,
+      "acquisition_used": "EI",
+      "adaptive_beta": 1.66,
+      "chosen_query": "0.999999-0.000000-0.000000-0.000000",
+      "predicted_mean": 8513.393580127298,
+      "predicted_std": 551.4847633577907,
+      "normalised_dist_to_best": 0.866,
+      "strategy_mode": "High Exploration (Sparse Gap)",
+      "alternative_queries": {
+        "UCB": "0.999999-0.000000-0.000000-0.000000",
+        "PI_eta": "0.999999-0.999999-0.968461-0.999999",
+        "EI_eta": "0.999999-0.000000-0.000000-0.000000"
+      }
+    },
+    "function_6": {
+      "dim": 5,
+      "n_samples": 22,
+      "best_observed_x": "0.520161-0.431178-0.719377-0.999999-0.000000",
+      "best_observed_y": -0.5733552708874707,
+      "acquisition_used": "EI",
+      "adaptive_beta": 1.79,
+      "chosen_query": "0.550034-0.322357-0.477485-0.859617-0.043211",
+      "predicted_mean": -0.4884862471986333,
+      "predicted_std": 0.1131035951870526,
+      "normalised_dist_to_best": 0.1362,
+      "strategy_mode": "Exploitation (Refining Peak)",
+      "alternative_queries": {
+        "UCB": "0.467317-0.461684-0.142797-0.999999-0.000000",
+        "PI_eta": "0.551003-0.365008-0.633838-0.935583-0.042022",
+        "EI_eta": "0.550034-0.322357-0.477485-0.859617-0.043211"
+      }
+    },
+    "function_7": {
+      "dim": 6,
+      "n_samples": 32,
+      "best_observed_x": "0.000000-0.258133-0.024879-0.161960-0.362851-0.694361",
+      "best_observed_y": 1.6238190271947093,
+      "acquisition_used": "UCB",
+      "adaptive_beta": 1.93,
+      "chosen_query": "0.000000-0.999999-0.999999-0.048203-0.356679-0.668611",
+      "predicted_mean": 1.5215513315936526,
+      "predicted_std": 0.12800254963299393,
+      "normalised_dist_to_best": 0.5025,
+      "strategy_mode": "Balanced Exploration/Exploitation",
+      "alternative_queries": {
+        "UCB": "0.000000-0.999999-0.999999-0.048203-0.356679-0.668611",
+        "PI_eta": "0.000000-0.205554-0.000000-0.147018-0.355083-0.682897",
+        "EI_eta": "0.000000-0.000000-0.616132-0.096053-0.361370-0.669121"
+      }
+    },
+    "function_8": {
+      "dim": 8,
+      "n_samples": 42,
+      "best_observed_x": "0.000000-0.000000-0.267065-0.000000-0.999999-0.694421-0.000000-0.000000",
+      "best_observed_y": 9.7048402320835,
+      "acquisition_used": "UCB",
+      "adaptive_beta": 2.21,
+      "chosen_query": "0.000000-0.000000-0.000000-0.652233-0.999999-0.763720-0.182208-0.999999",
+      "predicted_mean": 9.71597953893108,
+      "predicted_std": 0.23035607329937122,
+      "normalised_dist_to_best": 0.438,
+      "strategy_mode": "High Exploration (Sparse Gap)",
+      "alternative_queries": {
+        "UCB": "0.000000-0.000000-0.000000-0.652233-0.999999-0.763720-0.182208-0.999999",
+        "PI_eta": "0.061221-0.110898-0.189217-0.087444-0.999999-0.622027-0.209208-0.626427",
+        "EI_eta": "0.245785-0.673856-0.043195-0.837822-0.169631-0.697360-0.224466-0.068454"
+      }
+    }
+  }
+}
